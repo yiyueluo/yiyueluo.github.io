@@ -1,0 +1,10 @@
+item,published_specification,purpose,source
+TPU film,65 micrometers; adhesive backing,Substrate,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+Copper foil,50 micrometers; one-sided adhesive,Conductive traces,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+Solder paste,Sn42/Bi58; low temperature,Component assembly,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+Silver epoxy,See upstream procedure,Interlayer and module connections,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+PDMS,Published cure: 60 C for 2 hours per encapsulation stage,Component and yarn encapsulation,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+Transfer sheet,Strong grip,Copper transfer,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+Spray adhesive,See upstream procedure,Rolling preparation,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+UV-cured nail polish,Published cure about 2 minutes,Wire-joint reinforcement,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html
+Surface-mount components,0402 smallest package used in the documented prototypes,Circuit functions,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/build.html

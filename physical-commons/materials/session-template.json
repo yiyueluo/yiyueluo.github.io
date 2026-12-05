@@ -1,0 +1,29 @@
+{
+  "schema": "physical-commons/session-draft-0.1",
+  "status": "proposed; not a device adapter",
+  "session_id": "",
+  "device": {
+    "project": "",
+    "hardware_revision": "",
+    "firmware_version": "",
+    "placement": "",
+    "sampling_rate_hz": null
+  },
+  "measurement": {
+    "channels": [],
+    "units": [],
+    "clock_source": "",
+    "calibration_method": "",
+    "calibration_date": ""
+  },
+  "protocol": {
+    "task": "",
+    "environment": "",
+    "limitations": ""
+  },
+  "sharing": {
+    "license": "",
+    "consent_verified": false,
+    "access_conditions": ""
+  }
+}

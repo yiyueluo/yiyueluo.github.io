@@ -1,0 +1,6 @@
+yarn,component,measurement_or_output,integration,source
+Capacitive touch,Copper pads and 0402 resistors,Contact and gesture-related capacitance,Embroidery / hand-knitting / weaving,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/use.html
+IMU,LSM6DSO,6-axis inertial sensing,Embroidery / hand-knitting / weaving,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/use.html
+Light,LTR-329ALS-01,Visible + IR and IR-only channels,Embroidery / hand-knitting / weaving,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/use.html
+Humidity and temperature,HDC2010,Humidity and temperature,Embroidery / hand-knitting / weaving,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/use.html
+LED,0402 LED,Light output (not a sensor),Embroidery / hand-knitting / weaving,https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/use.html

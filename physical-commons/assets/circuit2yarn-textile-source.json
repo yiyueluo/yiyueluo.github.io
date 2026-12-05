@@ -1,0 +1,11 @@
+{
+  "image": "circuit2yarn-textile.jpg",
+  "source": "https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/Circuit2Yarn_Paper_Compressed.pdf",
+  "figure": 6,
+  "page": 7,
+  "credit": "Zhechen Zhao and coauthors, Circuit2Yarn, CHI 2026",
+  "license": "CC BY-NC-ND 4.0, as printed on the paper first page",
+  "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "note": "Complete embedded Figure 6 photograph extracted from the author-distributed PDF and converted from JPEG2000 to JPEG. No retouching. Project thumbnail uses CSS framing of the weaving panel; click opens the full embroidery/knitting/weaving image.",
+  "sha256": "baf06f8508bc0152730e3ab3780d6f8a7001a9af17bcd674f0a6c78ceeb9e4df"
+}

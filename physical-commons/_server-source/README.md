@@ -1,0 +1,1 @@
+Archived server implementation from the Sites version. GitHub Pages does not execute this code. No runtime database, R2 uploads, secrets, or hosting identity are included. The original complete checkout is retained locally.

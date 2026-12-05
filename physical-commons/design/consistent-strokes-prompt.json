@@ -1,0 +1,9 @@
+{
+  "mode": "built-in ImageGen",
+  "targets": [
+    "dance",
+    "rehabilitation",
+    "health-wellbeing"
+  ],
+  "reference": "public/assets/application-sports-lines.png"
+}

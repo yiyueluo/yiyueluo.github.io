@@ -1,0 +1,114 @@
+[
+  {
+    "file": "housing-bottom.stl",
+    "sha256": "f9d9f2f1cd408a2b58c7a2695b5a3759a54255c5bd82eba0baf0d12e984fa623",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "glove-cut-large.svg",
+    "sha256": "c6d77ad4434d65d6b4e634fca389a49c2a09695075bf57f870fe9a4dd0d470b6",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "glove-top-large.zip",
+    "sha256": "a1f7c63b77e5b713ce2e85e640312b5b586672e29e620d9492860f133e074f5f",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "housing-top.stl",
+    "sha256": "f984fea01192c4c07c4b85513f9f7cb32a927d7294f5d862d7d065efa9d6f796",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "glove-bottom-large.zip",
+    "sha256": "6a34b78d3d892c1cc85dec45fdeb1784fee295acb37a2e2a17f15f2c71931b52",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "readout-bom.csv",
+    "sha256": "45639be82988ed16cac85357cf3451a39ecd1dc1026a6d51fa30269d8f5b4672",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "stickies-ble-api.md",
+    "sha256": "24bc859cf58dca8c3f27cd694ed1ac2ca5d9b1ee7cbd3cd7096a7aa8f4a0e5a7",
+    "source": "https://github.com/cat-Yu/sensorimotor-stickies/tree/26c41771a3b9582fd105649a736f5a8ad0f2b177",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "readout-positions.csv",
+    "sha256": "c463d7ae824a9444e38048a9392dcd1cdddef4ceb1b2b757a66e7d24a956fea9",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "readout-gerbers.zip",
+    "sha256": "756caba6cf8fab3c928bb3a2d6733b4908fba52835d67e8824ae75638c1edb75",
+    "source": "https://wiresens-gloves.vercel.app/docs/",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "feedback-sticky.hex",
+    "sha256": "53e6ce1d7c6bdb72104fbe10886ee2a79dabf0b87feb0bcdefb9abb4c867053c",
+    "source": "https://github.com/cat-Yu/sensorimotor-stickies/tree/26c41771a3b9582fd105649a736f5a8ad0f2b177",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "sensing-sticky.hex",
+    "sha256": "5085fd1be16cd246cdb1c3c6ab2725b3eec490e48de2ba559816ac9153084c84",
+    "source": "https://github.com/cat-Yu/sensorimotor-stickies/tree/26c41771a3b9582fd105649a736f5a8ad0f2b177",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "stickies-source.zip",
+    "sha256": "00f8c1edddee44f74faf3c80c8e4886fb46f69a29675aa8b8d7c07f8107c0bfb",
+    "source": "https://github.com/cat-Yu/sensorimotor-stickies/tree/26c41771a3b9582fd105649a736f5a8ad0f2b177",
+    "retrieved": "2026-11-13",
+    "note": "Subset of upstream: PCB, firmware, documentation and license; apps excluded."
+  },
+  {
+    "file": "stickies-firmware-setup.md",
+    "sha256": "0dda9f091de6b825ed753c1c904e2c7727203ed02bb569caf1deabe91cecb341",
+    "source": "https://github.com/cat-Yu/sensorimotor-stickies/tree/26c41771a3b9582fd105649a736f5a8ad0f2b177",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "stickies-LICENSE.txt",
+    "sha256": "538a3f2ce264c52e388502a79e57efa6056ee72dbcc08f210f746fbf6dc1ec6a",
+    "source": "https://github.com/cat-Yu/sensorimotor-stickies/tree/26c41771a3b9582fd105649a736f5a8ad0f2b177",
+    "retrieved": "2026-11-13"
+  },
+  {
+    "file": "circuit2yarn-sensor-reference.csv",
+    "sha256": "56a5117957c40e810ade912010d11976fd6e7f5ff50a292882d4cfbf022f6956",
+    "source": "https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/",
+    "retrieved": "2026-11-30",
+    "upstream_commit": "b30be91f987fe7cccc1c0cc7533e267426fb0b04",
+    "note": "Physical Commons reference summary of official documentation; not original CAD or firmware.",
+    "license": "CC BY-SA 4.0 (Physical Commons reference summary)"
+  },
+  {
+    "file": "circuit2yarn-build-materials.csv",
+    "sha256": "1490e12b4c1face7e80e4fe27c352d9bfeeab6bcb082ec195479588bdbfe93f9",
+    "source": "https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/",
+    "retrieved": "2026-11-30",
+    "upstream_commit": "b30be91f987fe7cccc1c0cc7533e267426fb0b04",
+    "note": "Physical Commons reference summary of official documentation; not original CAD or firmware.",
+    "license": "CC BY-SA 4.0 (Physical Commons reference summary)"
+  },
+  {
+    "file": "circuit2yarn-workflow.md",
+    "sha256": "fe5418fafd5a43ea7794530d2faae96d877f5e761783df820c87869b075cc31d",
+    "source": "https://wellingtonmiao.github.io/Circuit2Yarn-Toolkit/docs/",
+    "retrieved": "2026-11-30",
+    "upstream_commit": "b30be91f987fe7cccc1c0cc7533e267426fb0b04",
+    "note": "Physical Commons reference summary of official documentation; not original CAD or firmware.",
+    "license": "CC BY-SA 4.0 (Physical Commons reference summary)"
+  }
+]

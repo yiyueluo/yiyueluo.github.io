@@ -6,7 +6,7 @@ This is a static migration of the latest site: project descriptions and photogra
 
 ## Hosting differences
 
-GitHub Pages serves static HTML/CSS/JavaScript. The Sites database-backed visitor map, download counters, global likes, ChatGPT sign-in, private uploads, and owner-only review dashboard are not running here. No visitor numbers are fabricated or carried over. Contributions use public GitHub pull requests, parser checks, and maintainer review. No private runtime data has been copied.
+GitHub Pages serves static HTML/CSS/JavaScript. The visitor map and total are restored with a separately deployable free Cloudflare Worker/D1 backend; see `analytics/README.md` for one-time activation. Until connected, the page explicitly shows tracking as pending. The Sites download counters, global likes, ChatGPT sign-in, private uploads, and owner-only review dashboard are not running here. No visitor numbers are fabricated or carried over. Contributions use public GitHub pull requests, parser checks, and maintainer review. No private runtime data has been copied.
 
 Server implementation and schema are retained in `_server-source` for future deployment to a compatible backend. Existing live metrics and private submissions remain only in the original private Sites project; they were not exported or deleted. No credentials or hosting identity are included.
 

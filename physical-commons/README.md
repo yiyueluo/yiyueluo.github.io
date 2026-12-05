@@ -2,7 +2,7 @@
 
 Published from the `physical-commons/` folder in `yiyueluo/yiyueluo.github.io`. The existing personal homepage and root CNAME are unchanged. Intended URL: https://yyueluo.com/physical-commons/.
 
-This is a static migration of the latest site: project descriptions and photographs, six application illustrations, five-second automatic carousel, integrated workflows, and local material downloads.
+This is a static migration of the latest site: project descriptions and photographs, six application illustrations, five-second automatic carousel, inline project guides, direct upstream website links, and preserved local material downloads. The duplicated materials catalog is omitted from the homepage; its files remain available at their existing URLs.
 
 ## Hosting differences
 

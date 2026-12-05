@@ -57,3 +57,18 @@
 @media(max-width:600px){.carousel-controls{justify-content:start}.carousel-controls button{padding:10px 12px}.carousel-controls [role=status]{min-width:50px;margin-left:auto}}
 
 :root{--ink:#243440;--muted:#596b78;--green:#315e7c;--pale:#f3f6f8;--paper:#fff;--line:#dbe3e8}button,input,textarea,select{accent-color:var(--green)}.map-caption i{background:var(--green)}.filters .active{background:var(--green);border-color:var(--green);color:#fff}.project-photo{background:var(--pale)}
+
+/* Project websites and inline quick-start guides. */
+#tools .project-title{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:6px}
+#tools .project-title:hover{color:var(--green);text-decoration-color:var(--green)}
+.project-title span{font-size:.65em;white-space:nowrap}
+#tools .project-website{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:500;padding:12px 0;color:var(--green);border-bottom:1px solid var(--line)}
+#tools .project-guide-toggle{border:1px solid var(--green);background:var(--green);color:#fff;margin:0;min-height:48px;text-align:left;width:100%;justify-content:space-between}
+#tools .project-guide-toggle:hover{background:var(--ink);border-color:var(--ink)}
+.project-guide-toggle[aria-expanded="true"]>span{transform:rotate(45deg)}
+#tools .project-guide{grid-column:1/-1;background:var(--pale);border-top:1px solid var(--line)}
+#tools .project-guide .guide{padding:28px 32px 18px}
+#tools .project-guide .source{margin-bottom:24px}
+.project-guide-toggle:focus-visible,.project-title:focus-visible,.project-website:focus-visible{outline:2px solid var(--green);outline-offset:5px}
+.legacy-anchor{display:block;height:0}
+@media(max-width:800px){#tools .project-guide .guide{padding:24px 18px 12px}#tools .project-guide .guide-grid{grid-template-columns:1fr;gap:24px}}

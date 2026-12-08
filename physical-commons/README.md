@@ -4,11 +4,11 @@ Published from the `physical-commons/` folder in `yiyueluo/yiyueluo.github.io`. 
 
 This is a static migration of the latest site: project descriptions and photographs, six application illustrations, five-second automatic carousel, inline project guides, direct upstream website links, and preserved local material downloads. The duplicated materials catalog is omitted from the homepage; its files remain available at their existing URLs.
 
-## Hosting differences
+## Hosting and contributions
 
-GitHub Pages serves static HTML/CSS/JavaScript. The visitor map and total are restored with a separately deployable free Cloudflare Worker/D1 backend; see `analytics/README.md` for one-time activation. The live endpoint is configured in `analytics-config.js`. Counts begin with this deployment; historical Sites visits are not imported. The Sites download counters, global likes, ChatGPT sign-in, private uploads, and owner-only review dashboard are not running here. No visitor numbers are fabricated or carried over. Contributions use public GitHub pull requests, parser checks, and maintainer review. No private runtime data has been copied.
+GitHub Pages serves the website. A free Cloudflare Worker and D1 database provide visitor totals and private file uploads. The contribution form includes format/readability checks, standalone Python/JavaScript syntax checks, optional Workers AI feedback, private receipts, and maintainer approval. Approved contributions appear on the homepage. Code tests are explicitly **not run** on the free service. See CONTRIBUTING.md and analytics/CONTRIBUTIONS.md.
 
-Server implementation and schema are retained in `_server-source` for future deployment to a compatible backend. Existing live metrics and private submissions remain only in the original private Sites project; they were not exported or deleted. No credentials or hosting identity are included.
+The original Sites global likes, download counters, and ChatGPT sign-in are not running here. The original private Sites data is separate; it has not been exported or deleted. Legacy server source remains in _server-source. No credentials are included in this repository.
 
 ## Attribution
 

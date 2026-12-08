@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {Miniflare} from 'miniflare';
 import {fileURLToPath} from 'node:url';
 test('real D1 visits deduplicate retries, aggregate countries, and reject invalid traffic',async()=>{
- const mf=new Miniflare({modules:true,scriptPath:fileURLToPath(new URL('./worker.mjs',import.meta.url)),compatibilityDate:'2026-05-15',d1Databases:['DB'],bindings:{ALLOWED_ORIGINS:'https://yyueluo.com'},cf:{country:'US'}});
+ const mf=new Miniflare({modules:true,scriptPath:fileURLToPath(new URL('./.test-bundle/worker.js',import.meta.url)),compatibilityDate:'2026-05-15',d1Databases:['DB'],bindings:{ALLOWED_ORIGINS:'https://yyueluo.com'},cf:{country:'US'}});
  try{
   const db=await mf.getD1Database('DB');
   const sql=await readFile(new URL('./schema.sql',import.meta.url),'utf8');

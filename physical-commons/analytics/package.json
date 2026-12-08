@@ -1,1 +1,22 @@
-{"name":"physical-commons-visitors","private":true,"type":"module","scripts":{"test":"node --test worker.test.mjs","dev":"wrangler dev","deploy":"wrangler deploy"},"devDependencies":{"miniflare":"4.20260730.0","wrangler":"4.171.0"}}
+{
+  "name": "physical-commons-visitors",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "wrangler deploy --dry-run --outdir .test-bundle && node --test *.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "miniflare": "4.20260730.0",
+    "wrangler": "4.171.0"
+  },
+  "dependencies": {
+    "papaparse": "5.7.1",
+    "fast-xml-parser": "5.12.1",
+    "pdf-lib": "1.17.1",
+    "fflate": "0.8.3",
+    "acorn": "8.15.0",
+    "@lezer/python": "1.1.18"
+  }
+}

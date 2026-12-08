@@ -1,3 +1,4 @@
+import {handleContributions} from './contributions.mjs';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 export default {
  async fetch(request, env) {
@@ -7,7 +8,11 @@ export default {
   const reply=(data,status=200)=>Response.json(data,{status,headers:{...cors,'Cache-Control':'no-store','Vary':'Origin','X-Content-Type-Options':'nosniff'}});
   if(origin&&!allowed.includes(origin))return reply({error:'Origin not allowed'},403);
   const path=new URL(request.url).pathname;
-  if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin'}});
+  if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type, Authorization, X-Submission-Token','Vary':'Origin'}});
+  if(path.startsWith('/contributions')) {
+   if(request.method==='POST'&&!allowed.includes(origin))return reply({error:'Origin required'},403);
+   const response=await handleContributions(request,env);const headers=new Headers(response.headers);for(const [key,value] of Object.entries(cors))headers.set(key,value);headers.set('Vary','Origin');return new Response(response.body,{status:response.status,headers});
+  }
   if(!env.DB)return reply({error:'Tracking not configured'},503);
   try {
    if(path==='/stats'&&request.method==='GET') {
@@ -37,5 +42,5 @@ export default {
    return reply({ok:true});
   }catch{return reply({error:'Visitor information temporarily unavailable'},503);}
  },
- async scheduled(event,env){await env.DB.prepare('DELETE FROM sessions WHERE created_at < ?').bind(Date.now()-90*86400000).run();}
+ async scheduled(event,env){await env.DB.prepare("DELETE FROM contributions WHERE status!='published' AND created_at < ?").bind(Date.now()-30*86400000).run();await env.DB.prepare('DELETE FROM sessions WHERE created_at < ?').bind(Date.now()-90*86400000).run();}
 };

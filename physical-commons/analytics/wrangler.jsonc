@@ -3,8 +3,26 @@
   "main": "worker.mjs",
   "compatibility_date": "2026-05-15",
   "workers_dev": true,
-  "observability": { "enabled": false },
-  "vars": { "ALLOWED_ORIGINS": "https://yyueluo.com" },
-  "triggers": { "crons": ["0 3 * * *"] },
-  "d1_databases": [{ "binding": "DB", "database_name": "physical-commons-visitors", "database_id": "817d5a4e-cad4-460a-97ce-e8418f4dc8f4" }]
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://yyueluo.com"
+  },
+  "triggers": {
+    "crons": [
+      "0 3 * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "physical-commons-visitors",
+      "database_id": "817d5a4e-cad4-460a-97ce-e8418f4dc8f4"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "preview_urls": false
 }

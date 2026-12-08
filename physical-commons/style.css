@@ -73,10 +73,13 @@
 .legacy-anchor{display:block;height:0}
 @media(max-width:800px){#tools .project-guide .guide{padding:24px 18px 12px}#tools .project-guide .guide-grid{grid-template-columns:1fr;gap:24px}}
 
-/* Clearly clickable photo cards, using the site's blue palette. */
-#tools .project-photo-link{display:block;padding:10px 10px 0;margin-bottom:12px;background:#e5eef5;border:1px solid #c4d5e2;color:var(--green);transition:background .15s,border-color .15s}
-#tools .project-photo-link:hover{background:#d7e5f0;border-color:var(--green);text-decoration:none}
+/* A subtle background across each entire project row. */
+#tools .tool{background:#eaf1f6;padding:32px 24px;margin:0 0 20px;border:1px solid #d5e1e9;grid-template-columns:300px minmax(0,1fr) 200px}
+#tools .project-photo-link{display:block;margin-bottom:12px;color:var(--green)}
+#tools .project-photo-link:hover{text-decoration:none}
 #tools .project-photo-link:focus-visible{outline:2px solid var(--green);outline-offset:4px}
 #tools .project-photo-link .project-photo{margin:0;max-width:none;width:100%;border:0;background:var(--paper)}
-#tools .photo-link-label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 2px;font-size:12px;font-weight:500;color:var(--green)}
-@media(prefers-reduced-motion:reduce){#tools .project-photo-link{transition:none}}
+#tools .photo-link-label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;font-size:12px;font-weight:500;color:var(--green)}
+#tools .project-photo-link:hover .photo-link-label{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1050px){#tools .tool{grid-template-columns:300px minmax(0,1fr)}}
+@media(max-width:800px){#tools .tool{grid-template-columns:minmax(0,1fr);padding:24px 18px}}

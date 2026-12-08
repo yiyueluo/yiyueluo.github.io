@@ -72,3 +72,11 @@
 .project-guide-toggle:focus-visible,.project-title:focus-visible,.project-website:focus-visible{outline:2px solid var(--green);outline-offset:5px}
 .legacy-anchor{display:block;height:0}
 @media(max-width:800px){#tools .project-guide .guide{padding:24px 18px 12px}#tools .project-guide .guide-grid{grid-template-columns:1fr;gap:24px}}
+
+/* Clearly clickable photo cards, using the site's blue palette. */
+#tools .project-photo-link{display:block;padding:10px 10px 0;margin-bottom:12px;background:#e5eef5;border:1px solid #c4d5e2;color:var(--green);transition:background .15s,border-color .15s}
+#tools .project-photo-link:hover{background:#d7e5f0;border-color:var(--green);text-decoration:none}
+#tools .project-photo-link:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+#tools .project-photo-link .project-photo{margin:0;max-width:none;width:100%;border:0;background:var(--paper)}
+#tools .photo-link-label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 2px;font-size:12px;font-weight:500;color:var(--green)}
+@media(prefers-reduced-motion:reduce){#tools .project-photo-link{transition:none}}

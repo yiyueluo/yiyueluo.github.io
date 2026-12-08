@@ -83,3 +83,9 @@
 #tools .project-photo-link:hover .photo-link-label{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:1050px){#tools .tool{grid-template-columns:300px minmax(0,1fr)}}
 @media(max-width:800px){#tools .tool{grid-template-columns:minmax(0,1fr);padding:24px 18px}}
+
+/* Sensor accents match the colored line-art illustrations. */
+.sequence-guide a[href="#stickies-project"],.scene-sensors a[href="#stickies-project"]{color:#a65010;border-color:#c36a21}
+.sequence-guide a[href="#glove-project"],.scene-sensors a[href="#glove-project"]{color:#24569d;border-color:#3066b4}
+.sequence-guide a[href="#yarn-project"],.scene-sensors a[href="#yarn-project"]{color:#08766a;border-color:#138477}
+.sequence-guide .key-patch,.scene-sensors .key-patch{border-color:currentColor}

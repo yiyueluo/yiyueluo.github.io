@@ -1,0 +1,32 @@
+{
+  "tool": "built-in image_gen",
+  "use_case": "precise-object-edit",
+  "assets": [
+    {
+      "input": "application-sports-lines.png",
+      "output": "application-sports-lines-color.png"
+    },
+    {
+      "input": "application-arts-lines.png",
+      "output": "application-arts-lines-color.png"
+    },
+    {
+      "input": "application-robotics-lines.png",
+      "output": "application-robotics-lines-color.png"
+    },
+    {
+      "input": "application-rehabilitation-consistent.png",
+      "output": "application-rehabilitation-consistent-color.png"
+    },
+    {
+      "input": "application-health-wellbeing-consistent.png",
+      "output": "application-health-wellbeing-consistent-color.png"
+    },
+    {
+      "input": "application-dance-consistent.png",
+      "output": "application-dance-consistent-color.png"
+    }
+  ],
+  "prompt": "Preserve the exact original character identity, pose, composition, objects, white background and thin black line art. Change only sensor strokes: rounded Stickies patch outlines and dots burnt orange #C36A21; existing tactile glove outlines and grids blue #3066B4; existing double-line garment yarn routes teal #138477. Sensor strokes slightly bolder for thumbnail clarity. No fills, shading, labels or new hardware. Bare hands remain black. Keep aspect ratio. Sports has bare hands and three patches; art and robotics have gridded gloves; rehabilitation, health and dance have bare hands. Robot arm, camera and props remain black.",
+  "rehabilitation_correction": "Restore both hands as plain bare hands with thin BLACK outlines, no gloves, no blue lines and no grids. Preserve all other parts, orange patches and teal yarn routes."
+}

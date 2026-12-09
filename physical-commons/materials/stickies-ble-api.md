@@ -1,12 +1,6 @@
----
-sidebar_position: 1
-title: BLE API Reference
-description: " "
----
-
 # BLE API Reference
 
-Every Sticky is an independent BLE peripheral exposing a role-specific GATT service — **Sensing** or **Feedback** — depending on which firmware it runs (see [Stickies + Your Own Control Layer](/docs/intro#stickies--your-own-control-layer)). You can build your own software against this API directly, without using the companion app.
+Every Sticky is an independent BLE peripheral exposing a role-specific GATT service — **Sensing** or **Feedback** — depending on which firmware it runs (see [Stickies + Your Own Control Layer](https://stickies.catherineyu.com/docs/intro#stickies--your-own-control-layer)). You can build your own software against this API directly, without using the companion app.
 
 ## Sensing service (`0x0001`)
 
@@ -34,4 +28,4 @@ Feedback firmware renders vibration patterns locally from a single `Motor Comman
 
 - `Echo` on both services is used for latency measurement (periodic echo request/response), not application data.
 - Both services expose device identity over BLE so a host app can distinguish sensing vs. feedback stickies without manual selection.
-- This API is deliberately raw/streaming — task semantics (metrics, calibration, feedback policies) are a host-side concern. See [Reference Implementations](/docs/develop/reference-implementations) for how the companion app builds on top of it.
+- This API is deliberately raw/streaming — task semantics (metrics, calibration, feedback policies) are a host-side concern. See [Reference Implementations](https://stickies.catherineyu.com/docs/develop/reference-implementations) for how the companion app builds on top of it.

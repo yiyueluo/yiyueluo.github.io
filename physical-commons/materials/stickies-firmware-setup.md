@@ -1,15 +1,9 @@
----
-sidebar_position: 1
-title: Firmware Setup & Flashing
-description: " "
----
-
 # Firmware Setup & Flashing
 :::tip[Check before you flash firmware]
 
 Switch on the Sticky. 
 
-If you see a **blinking blue light**, firmware is already flashed — skip ahead to **[Using the App](/docs/use/app-usage)**.
+If you see a **blinking blue light**, firmware is already flashed — skip ahead to **[Using the App](https://stickies.catherineyu.com/docs/use/app-usage)**.
 
 If there's no blink, either the firmware hasn't been flashed yet (continue with this guide) or the battery is dead.
 
@@ -94,7 +88,7 @@ If you have physical Stickies but haven't flashed firmware onto them yet, start 
    />
 
 
-The Sticky is now ready to use! Continue to **[Using the App](/docs/use/app-usage)** to connect them.
+The Sticky is now ready to use! Continue to **[Using the App](https://stickies.catherineyu.com/docs/use/app-usage)** to connect them.
 
 :::note
 Two role-specific firmware images exist: one shared across all [**sensing** stickies](https://github.com/cat-Yu/sensorimotor-stickies/blob/main/firmware/sensing_sticky.hex), one shared across all [**feedback** stickies](https://github.com/cat-Yu/sensorimotor-stickies/blob/main/firmware/feedback_sticky.hex). After firmware flashing, each Sticky advertises with the naming convention `STICKY-XX-XXXXXX`. The middle field identifies the Sticky type: `SENSE` for a sensing Sticky or `FB` for a feedback Sticky. The final six characters are taken from the unique chip identifier and distinguish individual devices.
